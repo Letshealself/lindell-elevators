@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us | Lindell Elevators</title>
+
+<style>
+:root {
+  --navy: #071B3A;
+  --blue: #123B70;
+  --gold: #D9AD55;
+  --white: #FFFFFF;
+  --light: #F5F6F8;
+  --text: #263449;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: var(--text);
+  line-height: 1.7;
+}
+
+header {
+  background: white;
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  color: var(--navy);
+  font-size: 27px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.logo span {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 5px;
+  text-align: center;
+}
+
+nav a {
+  color: var(--navy);
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.hero {
+  background: var(--navy);
+  color: white;
+  padding: 90px 8%;
+  text-align: center;
+}
+
+.hero p {
+  color: var(--gold);
+  letter-spacing: 3px;
+  font-size: 13px;
+}
+
+.hero h1 {
+  font-size: 44px;
+  margin: 15px 0;
+}
+
+.hero .intro {
+  max-width: 750px;
+  margin: auto;
+  color: #E0E7F0;
+}
+
+section {
+  padding: 75px 8%;
+}
+
+h2 {
+  color: var(--navy);
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.about {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.about p {
+  margin-bottom: 18px;
+}
+
+.highlight {
+  background: var(--light);
+  text-align: center;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-bottom: 3px solid var(--gold);
+}
+
+.card h3 {
+  color: var(--navy);
+  margin-bottom: 12px;
+}
+
+.cta {
+  background: var(--navy);
+  color: white;
+  text-align: center;
+}
+
+.cta h2 {
+  color: white;
+}
+
+.cta a {
+  display: inline-block;
+  margin-top: 20px;
+  background: var(--gold);
+  color: var(--navy);
+  padding: 13px 28px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+footer {
+  background: #041329;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  font-size: 13px;
+}
+
+@media(max-width: 600px) {
+  .hero h1 { font-size: 32px; }
+  nav a { margin: 5px 8px; }
+  section { padding: 50px 7%; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
+    LINDELL
+    <span>ELEVATORS</span>
+  </div>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="index.html#services">Services</a>
+    <a href="index.html#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <p>ABOUT LINDELL ELEVATORS</p>
+  <h1>More Than Elevators.<br>Complete Vertical Mobility Solutions.</h1>
+  <div class="intro">
+    Bringing experience, practical engineering and dependable
+    service to every elevator project.
+  </div>
+</div>
+
+<section>
+  <div class="about">
+    <h2>Who We Are</h2>
+
+    <p>
+      Lindell Elevators is an elevator solutions company with
+      20 years of business experience, providing services for
+      residential, commercial and institutional buildings.
+    </p>
+
+    <p>
+      We undertake new elevator installations, modernization
+      of existing elevators, repairs and Annual Maintenance
+      Contracts (AMC).
+    </p>
+
+    <p>
+      Every building has different requirements. We work to
+      understand each project and provide elevator solutions
+      suited to its space, usage and operational needs.
+    </p>
+  </div>
+</section>
+
+<section class="highlight">
+  <h2>What We Stand For</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Experience</h3>
+      <p>Two decades of business experience in elevator solutions.</p>
+    </div>
+
+    <div class="card">
+      <h3>Customized Solutions</h3>
+      <p>Elevator solutions planned around individual building requirements.</p>
+    </div>
+
+    <div class="card">
+      <h3>Reliable Service</h3>
+      <p>Installation, modernization, repairs and ongoing maintenance.</p>
+    </div>
+
+    <div class="card">
+      <h3>Customer Focus</h3>
+      <p>Practical solutions with attention to long-term performance.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Looking for the Right Elevator Partner?</h2>
+  <p>Let's discuss your building and elevator requirements.</p>
+  <a href="index.html#contact">GET IN TOUCH</a>
+</section>
+
+<footer>
+  <strong>LINDELL ELEVATORS</strong>
+  <p>Installation | Modernization | Repairs | AMC</p>
+  <p>© 2026 Lindell Elevators. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
