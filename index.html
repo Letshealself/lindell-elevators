@@ -1,0 +1,830 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lindell Elevators provides elevator installation, modernization, repairs, annual maintenance and customized lift solutions for residential and commercial buildings.">
+  <meta name="theme-color" content="#10243a">
+  <title>Lindell Elevators | Complete Elevator Solutions</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --navy: #10243a;
+      --navy-light: #1b3854;
+      --blue: #2878b9;
+      --gold: #d7a95b;
+      --white: #ffffff;
+      --light: #f3f6f9;
+      --text: #263648;
+      --muted: #687789;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      color: var(--text);
+      line-height: 1.7;
+      background: white;
+    }
+
+    a { text-decoration: none; color: inherit; }
+
+    .container {
+      width: min(1160px, 90%);
+      margin: auto;
+    }
+
+    header {
+      background: white;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 18px rgba(16,36,58,.07);
+    }
+
+    nav {
+      min-height: 82px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 25px;
+    }
+
+    .logo {
+      color: var(--navy);
+      font-family: 'Manrope', sans-serif;
+      font-size: 25px;
+      font-weight: 800;
+      letter-spacing: -1px;
+      line-height: 1.1;
+    }
+
+    .logo span {
+      color: var(--blue);
+    }
+
+    .logo small {
+      display: block;
+      font-size: 9px;
+      letter-spacing: 3px;
+      color: var(--muted);
+      font-weight: 600;
+      margin-top: 5px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .nav-links a:hover { color: var(--blue); }
+
+    .nav-cta, .button {
+      display: inline-block;
+      background: var(--blue);
+      color: white;
+      padding: 13px 23px;
+      border-radius: 5px;
+      font-weight: 700;
+      font-size: 13px;
+      transition: .25s;
+    }
+
+    .nav-cta:hover, .button:hover {
+      background: var(--navy);
+      transform: translateY(-2px);
+    }
+
+    .hero {
+      background: linear-gradient(115deg, #10243a 0%, #183b5b 65%, #24547a 100%);
+      color: white;
+      padding: 105px 0 95px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .hero:after {
+      content: "";
+      position: absolute;
+      width: 500px;
+      height: 500px;
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 50%;
+      right: -170px;
+      top: -120px;
+      box-shadow: 0 0 0 55px rgba(255,255,255,.025),
+                  0 0 0 110px rgba(255,255,255,.02);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 55px;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .eyebrow {
+      color: var(--gold);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-family: 'Manrope', sans-serif;
+      font-size: clamp(38px, 5vw, 61px);
+      line-height: 1.12;
+      letter-spacing: -2px;
+      margin-bottom: 24px;
+    }
+
+    h1 span { color: #e8bd75; }
+
+    .hero-copy {
+      color: #d6e0e9;
+      font-size: 16px;
+      max-width: 560px;
+      margin-bottom: 32px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .button-gold {
+      background: var(--gold);
+      color: var(--navy);
+    }
+
+    .button-outline {
+      border: 1px solid rgba(255,255,255,.6);
+      color: white;
+      padding: 12px 23px;
+      border-radius: 5px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .hero-art {
+      min-height: 370px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+    }
+
+    .lift-frame {
+      width: 245px;
+      height: 340px;
+      border: 8px solid #d5dce3;
+      border-bottom: 0;
+      background: linear-gradient(90deg,#8194a4,#dce3e9 45%,#8499a9);
+      position: relative;
+      box-shadow: 0 25px 65px rgba(0,0,0,.3);
+    }
+
+    .lift-frame:before, .lift-frame:after {
+      content: "";
+      position: absolute;
+      top: 0;
+      height: 100%;
+      width: 50%;
+      background: linear-gradient(90deg,#73899c,#c9d3dc 50%,#8195a7);
+      border: 2px solid #e8edf1;
+    }
+
+    .lift-frame:before { left: 0; }
+    .lift-frame:after { right: 0; }
+
+    .lift-top {
+      position: absolute;
+      top: -34px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 70px;
+      height: 24px;
+      border-radius: 4px;
+      background: #e8bd75;
+      color: var(--navy);
+      text-align: center;
+      font-size: 12px;
+      font-weight: 800;
+      z-index: 3;
+      line-height: 24px;
+    }
+
+    .lift-light {
+      position: absolute;
+      z-index: 4;
+      width: 5px;
+      height: 5px;
+      background: white;
+      border-radius: 50%;
+      top: 15px;
+      left: 50%;
+      box-shadow: 0 0 14px 5px rgba(255,255,255,.8);
+    }
+
+    .art-caption {
+      position: absolute;
+      bottom: 2px;
+      right: 0;
+      background: white;
+      color: var(--navy);
+      padding: 15px 20px;
+      border-left: 4px solid var(--gold);
+      font-size: 12px;
+      font-weight: 700;
+      box-shadow: 0 8px 30px rgba(0,0,0,.2);
+    }
+
+    .trust {
+      background: white;
+      padding: 30px 0;
+      border-bottom: 1px solid #e8edf2;
+    }
+
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(4,1fr);
+      text-align: center;
+      gap: 20px;
+    }
+
+    .trust-item strong {
+      display: block;
+      color: var(--navy);
+      font-family: 'Manrope', sans-serif;
+      font-size: 23px;
+    }
+
+    .trust-item span {
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    section { padding: 85px 0; }
+
+    .section-heading {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 48px;
+    }
+
+    .section-heading .eyebrow { color: var(--blue); }
+
+    h2 {
+      font-family: 'Manrope', sans-serif;
+      color: var(--navy);
+      font-size: clamp(29px,4vw,40px);
+      line-height: 1.25;
+      letter-spacing: -1px;
+      margin-bottom: 15px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .services { background: var(--light); }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 22px;
+    }
+
+    .service-card {
+      background: white;
+      padding: 30px 27px;
+      border-radius: 7px;
+      border: 1px solid #e6ebf0;
+      transition: .25s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 15px 35px rgba(16,36,58,.09);
+      border-color: var(--blue);
+    }
+
+    .service-icon {
+      width: 51px;
+      height: 51px;
+      display: grid;
+      place-items: center;
+      background: #eaf2f9;
+      color: var(--blue);
+      border-radius: 7px;
+      font-size: 25px;
+      margin-bottom: 20px;
+    }
+
+    .service-card h3 {
+      font-family: 'Manrope', sans-serif;
+      font-size: 18px;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .service-card p {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 65px;
+      align-items: center;
+    }
+
+    .about-panel {
+      background: var(--navy);
+      min-height: 360px;
+      border-radius: 8px;
+      padding: 45px;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .about-panel:before {
+      content: "L";
+      position: absolute;
+      top: -105px;
+      left: 25px;
+      font-family: 'Manrope', sans-serif;
+      font-size: 380px;
+      font-weight: 800;
+      color: rgba(255,255,255,.045);
+      line-height: 1;
+    }
+
+    .about-panel h3 {
+      font-size: 25px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .about-panel p {
+      color: #d3dfeb;
+      font-size: 14px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .about-copy p {
+      color: var(--muted);
+      font-size: 15px;
+      margin: 18px 0;
+    }
+
+    .check-list {
+      list-style: none;
+      margin: 24px 0;
+    }
+
+    .check-list li {
+      margin: 12px 0;
+      color: var(--text);
+      font-size: 14px;
+    }
+
+    .check-list li:before {
+      content: "✓";
+      color: var(--blue);
+      font-weight: 800;
+      margin-right: 12px;
+    }
+
+    .solutions { background: var(--light); }
+
+    .solution-grid {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 18px;
+    }
+
+    .solution {
+      background: white;
+      padding: 25px;
+      border-radius: 6px;
+      border-bottom: 3px solid var(--blue);
+    }
+
+    .solution h3 {
+      color: var(--navy);
+      font-size: 17px;
+      margin-bottom: 7px;
+    }
+
+    .solution p {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .cta {
+      background: linear-gradient(110deg,var(--navy),var(--navy-light));
+      color: white;
+      text-align: center;
+      padding: 75px 0;
+    }
+
+    .cta h2 { color: white; }
+    .cta p {
+      color: #d3dfeb;
+      margin: 15px auto 28px;
+      max-width: 600px;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+    }
+
+    .contact-copy p {
+      color: var(--muted);
+      margin: 12px 0;
+      font-size: 14px;
+    }
+
+    .contact-box {
+      background: var(--light);
+      padding: 30px;
+      border-radius: 7px;
+    }
+
+    .contact-box h3 {
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+
+    footer {
+      background: #0a1928;
+      color: #d3dfeb;
+      padding: 32px 0;
+      text-align: center;
+      font-size: 12px;
+    }
+
+    footer strong { color: white; }
+
+    @media(max-width:850px) {
+      .nav-links { gap: 12px; }
+      .nav-links a:not(.nav-cta) { display: none; }
+      .hero-grid, .about-grid, .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero { padding: 75px 0; }
+      .hero-art { min-height: 350px; }
+      .service-grid { grid-template-columns: repeat(2,1fr); }
+      .solution-grid { grid-template-columns: repeat(2,1fr); }
+    }
+
+    @media(max-width:560px) {
+      nav { min-height: 72px; }
+      .logo { font-size: 21px; }
+      .nav-cta { padding: 10px 13px; font-size: 11px; }
+      .trust-grid { grid-template-columns: repeat(2,1fr); }
+      .service-grid, .solution-grid { grid-template-columns: 1fr; }
+      section { padding: 65px 0; }
+      .about-panel { padding: 30px; min-height: 300px; }
+      .hero-art { transform: scale(.88); }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <a href="#home" class="logo">
+        LINDELL<span>.</span>
+        <small>ELEVATORS</small>
+      </a>
+
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#services">Services</a>
+        <a href="#solutions">Solutions</a>
+        <a href="#contact" class="nav-cta">GET AN ENQUIRY</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">Complete Elevator Solutions</div>
+
+        <h1>
+          Moving You<br>
+          Forward with<br>
+          <span>Confidence.</span>
+        </h1>
+
+        <p class="hero-copy">
+          From new elevator installations and modernization
+          to repairs and annual maintenance, Lindell Elevators
+          delivers solutions designed around your building
+          and your requirements.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#contact" class="button button-gold">
+            DISCUSS YOUR PROJECT
+          </a>
+          <a href="#services" class="button-outline">
+            EXPLORE OUR SERVICES
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <div class="lift-frame">
+          <div class="lift-top">LIFT</div>
+          <div class="lift-light"></div>
+        </div>
+        <div class="art-caption">
+          ENGINEERED FOR YOUR NEEDS
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="trust">
+    <div class="container trust-grid">
+      <div class="trust-item">
+        <strong>20 Years</strong>
+        <span>Business Experience</span>
+      </div>
+      <div class="trust-item">
+        <strong>Complete</strong>
+        <span>Elevator Solutions</span>
+      </div>
+      <div class="trust-item">
+        <strong>Customized</strong>
+        <span>Project Requirements</span>
+      </div>
+      <div class="trust-item">
+        <strong>Ongoing</strong>
+        <span>Service & Maintenance</span>
+      </div>
+    </div>
+  </div>
+
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-heading">
+        <div class="eyebrow">What We Do</div>
+        <h2>Our Elevator Services</h2>
+        <p>
+          Complete elevator services, from planning and
+          installation to modernization, repairs and
+          ongoing maintenance.
+        </p>
+      </div>
+
+      <div class="service-grid">
+
+        <article class="service-card">
+          <div class="service-icon">↕</div>
+          <h3>New Elevator Installation</h3>
+          <p>
+            Elevator installation solutions planned around
+            your building, space, usage and project needs.
+          </p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">⚙</div>
+          <h3>Elevator Modernization</h3>
+          <p>
+            Upgrade existing elevators with suitable
+            modernization solutions for changing requirements.
+          </p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">🔧</div>
+          <h3>Elevator Repairs</h3>
+          <p>
+            Repair and troubleshooting services to address
+            elevator faults and operational concerns.
+          </p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">✓</div>
+          <h3>Annual Maintenance Contracts</h3>
+          <p>
+            Planned maintenance and ongoing service support
+            for elevators under AMC arrangements.
+          </p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">⌂</div>
+          <h3>Customized Solutions</h3>
+          <p>
+            Elevator configurations tailored to building
+            layouts, capacity requirements and usage.
+          </p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">↗</div>
+          <h3>Optimization</h3>
+          <p>
+            Solutions to improve elevator suitability,
+            performance and utilization for your building.
+          </p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container about-grid">
+
+      <div class="about-panel">
+        <h3>Experience That Moves People.</h3>
+        <p>
+          Practical elevator solutions backed by
+          two decades of business experience.
+        </p>
+      </div>
+
+      <div class="about-copy">
+        <div class="eyebrow">About Lindell Elevators</div>
+        <h2>More Than Elevators. Complete Vertical Mobility Solutions.</h2>
+
+        <p>
+          At Lindell Elevators, we undertake elevator
+          installation, modernization, repairs and
+          annual maintenance for a wide range of buildings.
+        </p>
+
+        <p>
+          We understand that every building has different
+          requirements. Our approach is to understand the
+          project, assess its needs and provide appropriate
+          elevator solutions.
+        </p>
+
+        <ul class="check-list">
+          <li>Residential and commercial elevator projects</li>
+          <li>New installations and modernization</li>
+          <li>Repairs and maintenance services</li>
+          <li>Customized elevator configurations</li>
+          <li>Solutions for different building requirements</li>
+        </ul>
+
+        <a href="#contact" class="button">TALK TO OUR TEAM</a>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="solutions" id="solutions">
+    <div class="container">
+
+      <div class="section-heading">
+        <div class="eyebrow">Our Solutions</div>
+        <h2>Elevators for Different Environments</h2>
+        <p>
+          Different buildings demand different elevator
+          solutions. We undertake projects across
+          residential, commercial and institutional settings.
+        </p>
+      </div>
+
+      <div class="solution-grid">
+
+        <article class="solution">
+          <h3>Home Elevators</h3>
+          <p>Solutions for private residences and individual homes.</p>
+        </article>
+
+        <article class="solution">
+          <h3>Apartment Elevators</h3>
+          <p>Elevators designed around residential building requirements.</p>
+        </article>
+
+        <article class="solution">
+          <h3>Hospital Elevators</h3>
+          <p>Solutions for healthcare facilities and patient movement.</p>
+        </article>
+
+        <article class="solution">
+          <h3>Shopping Mall Elevators</h3>
+          <p>Elevator solutions for commercial and retail environments.</p>
+        </article>
+
+        <article class="solution">
+          <h3>Commercial Elevators</h3>
+          <p>Solutions for offices and other commercial buildings.</p>
+        </article>
+
+        <article class="solution">
+          <h3>Customized Elevators</h3>
+          <p>Configurations based on specific project needs.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="container">
+      <div class="eyebrow">Let's Discuss Your Requirements</div>
+      <h2>Looking for the Right Elevator Solution?</h2>
+      <p>
+        Whether you need a new installation, modernization,
+        repairs or an annual maintenance contract,
+        let's discuss your project.
+      </p>
+      <a href="#contact" class="button button-gold">
+        CONTACT LINDELL ELEVATORS
+      </a>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container contact-grid">
+
+      <div class="contact-copy">
+        <div class="eyebrow">Get In Touch</div>
+        <h2>Let's Talk About Your Project.</h2>
+        <p>
+          Contact Lindell Elevators for installation,
+          modernization, repairs, AMC and customized
+          elevator requirements.
+        </p>
+        <p><strong>Company:</strong> Lindell Elevators</p>
+        <p><strong>Website:</strong> lindellelevators.in</p>
+        <p><strong>Location:</strong> To be updated</p>
+        <p><strong>Phone:</strong> To be updated</p>
+        <p><strong>Email:</strong> To be updated</p>
+      </div>
+
+      <div class="contact-box">
+        <h3>Tell Us What You Need</h3>
+        <p>
+          For a new elevator project, an existing lift
+          requiring modernization, repair or AMC,
+          get in touch with our team.
+        </p>
+        <a href="#home" class="button">
+          BACK TO TOP
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <strong>LINDELL ELEVATORS</strong>
+    <p>Installation | Modernization | Repairs | AMC</p>
+    <p>© 2026 Lindell Elevators. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
