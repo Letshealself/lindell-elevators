@@ -2,212 +2,244 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Projects & Gallery | LINDELL ELEVATORS</title>
-  <meta name="description" content="Explore elevator projects and installations by LINDELL ELEVATORS.">
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects & Gallery | Lindell Elevators</title>
+<meta name="description" content="Explore elevator projects and installations by Lindell Elevators.">
 
-    body {
-      font-family: Arial, sans-serif;
-      background: #071B3A;
-      color: #ffffff;
-      line-height: 1.7;
-    }
+<style>
+:root {
+  --navy: #071B3A;
+  --blue: #123B70;
+  --gold: #D9AD55;
+  --white: #FFFFFF;
+  --light: #F5F6F8;
+  --text: #263449;
+}
 
-    header {
-      padding: 22px 8%;
-      background: #06152d;
-      border-bottom: 1px solid rgba(217,173,85,0.35);
-    }
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
-    .logo {
-      color: #D9AD55;
-      font-size: 25px;
-      font-weight: bold;
-      letter-spacing: 3px;
-    }
+body {
+  font-family: Arial, sans-serif;
+  color: var(--text);
+  line-height: 1.7;
+}
 
-    .logo span {
-      display: block;
-      color: #ffffff;
-      font-size: 11px;
-      letter-spacing: 5px;
-      margin-top: 2px;
-    }
+/* Common website header */
 
-    nav {
-      margin-top: 18px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 22px;
-    }
+header {
+  background: white;
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
 
-    nav a {
-      color: #ffffff;
-      text-decoration: none;
-      font-size: 14px;
-    }
+.logo {
+  color: var(--navy);
+  font-size: 27px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
 
-    nav a:hover {
-      color: #D9AD55;
-    }
+.logo span {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 5px;
+  text-align: center;
+}
 
-    .hero {
-      padding: 90px 8% 75px;
-      background: linear-gradient(135deg, #071B3A, #123B70);
-    }
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px;
+}
 
-    .hero h1 {
-      font-size: clamp(32px, 5vw, 48px);
-      line-height: 1.2;
-      margin-bottom: 22px;
-    }
+nav a {
+  color: var(--navy);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+}
 
-    .hero h1 span {
-      color: #D9AD55;
-    }
+nav a:hover {
+  color: var(--blue);
+}
 
-    .hero p {
-      max-width: 700px;
-      color: #dce4ef;
-      font-size: 17px;
-    }
+/* Hero section */
 
-    section {
-      padding: 65px 8%;
-    }
+.hero {
+  background: var(--navy);
+  color: white;
+  padding: 90px 8%;
+  text-align: center;
+}
 
-    .section-title {
-      color: #D9AD55;
-      font-size: 29px;
-      margin-bottom: 18px;
-    }
+.hero .tag {
+  color: var(--gold);
+  letter-spacing: 3px;
+  font-size: 13px;
+}
 
-    .intro {
-      max-width: 850px;
-      color: #dce4ef;
-      margin-bottom: 35px;
-    }
+.hero h1 {
+  font-size: 44px;
+  margin: 15px 0;
+}
 
-    .gallery {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 22px;
-    }
+.hero .intro {
+  max-width: 750px;
+  margin: auto;
+  color: #E0E7F0;
+}
 
-    .gallery-card {
-      background: #102b50;
-      border: 1px solid rgba(217,173,85,0.25);
-      border-radius: 10px;
-      overflow: hidden;
-    }
+/* Content sections */
 
-    .photo-placeholder {
-      min-height: 210px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 25px;
-      background: linear-gradient(145deg, #183d68, #0b2342);
-      color: #D9AD55;
-      font-size: 16px;
-      letter-spacing: 1px;
-    }
+section {
+  padding: 75px 8%;
+}
 
-    .gallery-text {
-      padding: 22px;
-    }
+h2 {
+  color: var(--navy);
+  font-size: 32px;
+  margin-bottom: 20px;
+}
 
-    .gallery-text h3 {
-      color: #D9AD55;
-      font-size: 18px;
-      margin-bottom: 8px;
-    }
+.section-intro {
+  max-width: 850px;
+  margin-bottom: 35px;
+}
 
-    .gallery-text p {
-      color: #dce4ef;
-      font-size: 14px;
-    }
+.highlight {
+  background: var(--light);
+  text-align: center;
+}
 
-    .video-placeholder {
-      background: #102b50;
-      border: 1px solid rgba(217,173,85,0.25);
-      border-radius: 10px;
-      padding: 35px;
-      text-align: center;
-      margin-top: 25px;
-    }
+/* Project gallery */
 
-    .play-icon {
-      font-size: 42px;
-      color: #D9AD55;
-      margin-bottom: 12px;
-    }
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 35px;
+}
 
-    .video-placeholder h3 {
-      color: #D9AD55;
-      margin-bottom: 10px;
-    }
+.gallery-card {
+  background: white;
+  border: 1px solid #e2e5ea;
+  border-bottom: 3px solid var(--gold);
+}
 
-    .video-placeholder p {
-      color: #dce4ef;
-    }
+.photo-placeholder {
+  min-height: 210px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 25px;
+  background: #e9edf3;
+  color: var(--navy);
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
 
-    .cta {
-      text-align: center;
-      background: #123B70;
-    }
+.gallery-text {
+  padding: 25px;
+}
 
-    .cta h2 {
-      color: #D9AD55;
-      font-size: 29px;
-      margin-bottom: 15px;
-    }
+.gallery-text h3 {
+  color: var(--navy);
+  font-size: 19px;
+  margin-bottom: 10px;
+}
 
-    .cta p {
-      color: #dce4ef;
-      margin-bottom: 25px;
-    }
+.gallery-text p {
+  color: var(--text);
+  font-size: 15px;
+}
 
-    .button {
-      display: inline-block;
-      padding: 13px 27px;
-      background: #D9AD55;
-      color: #071B3A;
-      text-decoration: none;
-      font-weight: bold;
-      border-radius: 4px;
-    }
+/* Video section */
 
-    footer {
-      padding: 25px 8%;
-      text-align: center;
-      background: #06152d;
-      color: #aebbd0;
-      font-size: 13px;
-    }
+.video-box {
+  background: var(--light);
+  padding: 40px 25px;
+  text-align: center;
+  margin-top: 30px;
+  border-bottom: 3px solid var(--gold);
+}
 
-    @media (max-width: 600px) {
-      nav {
-        gap: 13px;
-      }
+.play-icon {
+  font-size: 42px;
+  color: var(--blue);
+  margin-bottom: 12px;
+}
 
-      .hero {
-        padding-top: 65px;
-      }
+.video-box h3 {
+  color: var(--navy);
+  margin-bottom: 10px;
+}
 
-      section {
-        padding: 50px 7%;
-      }
-    }
-  </style>
+.video-box p {
+  color: var(--text);
+}
+
+/* Call to action */
+
+.cta {
+  background: var(--navy);
+  color: white;
+  text-align: center;
+}
+
+.cta h2 {
+  color: white;
+}
+
+.cta a {
+  display: inline-block;
+  margin-top: 20px;
+  background: var(--gold);
+  color: var(--navy);
+  padding: 13px 28px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Footer */
+
+footer {
+  background: #041329;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  font-size: 13px;
+}
+
+@media(max-width: 600px) {
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  nav {
+    gap: 10px;
+  }
+
+  nav a {
+    font-size: 12px;
+  }
+
+  section {
+    padding: 50px 7%;
+  }
+}
+</style>
 </head>
 
 <body>
@@ -226,22 +258,24 @@
     <a href="repairs-amc.html">Repairs & AMC</a>
     <a href="solutions.html">Solutions</a>
     <a href="projects.html">Projects</a>
-    <a href="index.html#contact">Contact</a>
+    <a href="contact.html">Contact</a>
   </nav>
 </header>
 
 <div class="hero">
-  <h1>Our Work. <span>Our Projects.</span></h1>
-  <p>
+  <p class="tag">OUR PROJECTS</p>
+  <h1>Our Work. Our Projects.</h1>
+  <div class="intro">
     Every elevator project reflects a building's requirements,
     careful planning and the work involved in bringing an
     elevator system into operation.
-  </p>
+  </div>
 </div>
 
 <section>
-  <h2 class="section-title">Project Gallery</h2>
-  <p class="intro">
+  <h2>Project Gallery</h2>
+
+  <p class="section-intro">
     We look forward to sharing photographs of our elevator
     installations and completed projects here. This gallery
     will be updated with actual project images.
@@ -291,14 +325,15 @@
   </div>
 </section>
 
-<section>
-  <h2 class="section-title">Videos & Demonstrations</h2>
-  <p class="intro">
+<section class="highlight">
+  <h2>Videos & Demonstrations</h2>
+
+  <p class="section-intro">
     Watch this space for videos featuring our elevator
     installations, project work and company activities.
   </p>
 
-  <div class="video-placeholder">
+  <div class="video-box">
     <div class="play-icon">▶</div>
     <h3>Company Videos Coming Soon</h3>
     <p>
@@ -308,17 +343,19 @@
   </div>
 </section>
 
-<div class="cta">
+<section class="cta">
   <h2>Interested in Our Work?</h2>
   <p>
-    Contact LINDELL ELEVATORS to discuss your
+    Contact Lindell Elevators to discuss your
     elevator requirements.
   </p>
-  <a class="button" href="index.html#contact">Contact Us</a>
-</div>
+  <a href="contact.html">CONTACT US</a>
+</section>
 
 <footer>
-  © 2026 LINDELL ELEVATORS. All Rights Reserved.
+  <strong>LINDELL ELEVATORS</strong>
+  <p>Installation | Modernization | Repairs | AMC</p>
+  <p>© 2026 Lindell Elevators. All rights reserved.</p>
 </footer>
 
 </body>
