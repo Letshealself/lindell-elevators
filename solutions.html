@@ -2,181 +2,211 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Elevator Solutions | LINDELL ELEVATORS</title>
-  <meta name="description" content="Explore elevator solutions for homes, apartments, hospitals, shopping malls and commercial buildings by LINDELL ELEVATORS.">
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elevator Solutions | LINDELL ELEVATORS</title>
+<meta name="description" content="Explore elevator solutions for homes, apartments, hospitals, shopping malls and commercial buildings by LINDELL ELEVATORS.">
 
-    body {
-      font-family: Arial, sans-serif;
-      background: #071B3A;
-      color: #ffffff;
-      line-height: 1.7;
-    }
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
-    header {
-      padding: 22px 8%;
-      background: #06152d;
-      border-bottom: 1px solid rgba(217,173,85,0.35);
-    }
+body {
+  font-family: Arial, sans-serif;
+  background: #071B3A;
+  color: #ffffff;
+  line-height: 1.7;
+}
 
-    .logo {
-      color: #D9AD55;
-      font-size: 25px;
-      font-weight: bold;
-      letter-spacing: 3px;
-    }
+/* UNIFORM WEBSITE HEADER */
+header {
+  background: #ffffff;
+  padding: 18px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
 
-    .logo span {
-      display: block;
-      color: #ffffff;
-      font-size: 11px;
-      letter-spacing: 5px;
-      margin-top: 2px;
-    }
+.logo {
+  color: #071B3A;
+  font-size: 25px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  line-height: 1.2;
+}
 
-    nav {
-      margin-top: 18px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 22px;
-    }
+.logo span {
+  display: block;
+  font-size: 9px;
+  letter-spacing: 4px;
+  text-align: center;
+}
 
-    nav a {
-      color: #ffffff;
-      text-decoration: none;
-      font-size: 14px;
-    }
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
 
-    nav a:hover {
-      color: #D9AD55;
-    }
+nav a {
+  color: #071B3A;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+}
 
-    .hero {
-      padding: 90px 8% 75px;
-      background: linear-gradient(135deg, #071B3A, #123B70);
-    }
+nav a:hover {
+  color: #2878b9;
+}
 
-    .hero h1 {
-      font-size: clamp(32px, 5vw, 48px);
-      line-height: 1.2;
-      max-width: 750px;
-      margin-bottom: 22px;
-    }
+nav .contact-button {
+  background: #2878b9;
+  color: white;
+  padding: 11px 17px;
+  border-radius: 4px;
+}
 
-    .hero h1 span {
-      color: #D9AD55;
-    }
+nav .contact-button:hover {
+  background: #123B70;
+  color: white;
+}
 
-    .hero p {
-      max-width: 700px;
-      color: #dce4ef;
-      font-size: 17px;
-    }
+/* HERO */
+.hero {
+  padding: 90px 8% 75px;
+  background: linear-gradient(135deg, #071B3A, #123B70);
+}
 
-    section {
-      padding: 65px 8%;
-    }
+.hero h1 {
+  font-size: clamp(32px, 5vw, 48px);
+  line-height: 1.2;
+  max-width: 750px;
+  margin-bottom: 22px;
+}
 
-    .section-title {
-      color: #D9AD55;
-      font-size: 29px;
-      margin-bottom: 18px;
-    }
+.hero h1 span {
+  color: #D9AD55;
+}
 
-    .intro {
-      max-width: 850px;
-      color: #dce4ef;
-      margin-bottom: 35px;
-    }
+.hero p {
+  max-width: 700px;
+  color: #dce4ef;
+  font-size: 17px;
+}
 
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-      gap: 22px;
-    }
+/* CONTENT */
+section {
+  padding: 65px 8%;
+}
 
-    .card {
-      background: #102b50;
-      border: 1px solid rgba(217,173,85,0.25);
-      border-radius: 10px;
-      padding: 28px;
-    }
+.section-title {
+  color: #D9AD55;
+  font-size: 29px;
+  margin-bottom: 18px;
+}
 
-    .card h3 {
-      color: #D9AD55;
-      font-size: 19px;
-      margin-bottom: 12px;
-    }
+.intro {
+  max-width: 850px;
+  color: #dce4ef;
+  margin-bottom: 35px;
+}
 
-    .card p {
-      color: #dce4ef;
-      font-size: 15px;
-    }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 22px;
+}
 
-    .highlight {
-      background: #102b50;
-      border-left: 4px solid #D9AD55;
-      padding: 28px;
-      border-radius: 6px;
-      margin-top: 30px;
-      color: #dce4ef;
-    }
+.card {
+  background: #102b50;
+  border: 1px solid rgba(217,173,85,0.25);
+  border-radius: 10px;
+  padding: 28px;
+}
 
-    .cta {
-      text-align: center;
-      background: #123B70;
-    }
+.card h3 {
+  color: #D9AD55;
+  font-size: 19px;
+  margin-bottom: 12px;
+}
 
-    .cta h2 {
-      color: #D9AD55;
-      font-size: 29px;
-      margin-bottom: 15px;
-    }
+.card p {
+  color: #dce4ef;
+  font-size: 15px;
+}
 
-    .cta p {
-      color: #dce4ef;
-      margin-bottom: 25px;
-    }
+.highlight {
+  background: #102b50;
+  border-left: 4px solid #D9AD55;
+  padding: 28px;
+  border-radius: 6px;
+  margin-top: 30px;
+  color: #dce4ef;
+}
 
-    .button {
-      display: inline-block;
-      padding: 13px 27px;
-      background: #D9AD55;
-      color: #071B3A;
-      text-decoration: none;
-      font-weight: bold;
-      border-radius: 4px;
-    }
+/* CALL TO ACTION */
+.cta {
+  text-align: center;
+  background: #123B70;
+  padding: 65px 8%;
+}
 
-    footer {
-      padding: 25px 8%;
-      text-align: center;
-      background: #06152d;
-      color: #aebbd0;
-      font-size: 13px;
-    }
+.cta h2 {
+  color: #D9AD55;
+  font-size: 29px;
+  margin-bottom: 15px;
+}
 
-    @media (max-width: 600px) {
-      nav {
-        gap: 13px;
-      }
+.cta p {
+  color: #dce4ef;
+  margin-bottom: 25px;
+}
 
-      .hero {
-        padding-top: 65px;
-      }
+.button {
+  display: inline-block;
+  padding: 13px 27px;
+  background: #D9AD55;
+  color: #071B3A;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 4px;
+}
 
-      section {
-        padding: 50px 7%;
-      }
-    }
-  </style>
+footer {
+  padding: 25px 8%;
+  text-align: center;
+  background: #06152d;
+  color: #aebbd0;
+  font-size: 13px;
+}
+
+/* MOBILE */
+@media (max-width: 700px) {
+  header {
+    justify-content: center;
+    text-align: center;
+  }
+
+  nav {
+    gap: 12px;
+  }
+
+  .hero {
+    padding-top: 65px;
+  }
+
+  section {
+    padding: 50px 7%;
+  }
+}
+</style>
 </head>
 
 <body>
@@ -194,7 +224,8 @@
     <a href="modernization.html">Modernization</a>
     <a href="repairs-amc.html">Repairs & AMC</a>
     <a href="solutions.html">Solutions</a>
-    <a href="index.html#contact">Contact</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html" class="contact-button">CONTACT US</a>
   </nav>
 </header>
 
@@ -209,6 +240,7 @@
 
 <section>
   <h2 class="section-title">Solutions We Offer</h2>
+
   <p class="intro">
     From private residences to large buildings, elevator
     requirements vary with the space, usage and needs of
@@ -287,7 +319,7 @@
     Tell us about your building and elevator requirements.
     We would be happy to discuss a suitable solution.
   </p>
-  <a class="button" href="index.html#contact">Contact Us</a>
+  <a class="button" href="contact.html">Contact Us</a>
 </div>
 
 <footer>
