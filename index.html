@@ -260,31 +260,34 @@
     }
 
     .trust {
-      background: white;
-      padding: 30px 0;
-      border-bottom: 1px solid #e8edf2;
-    }
+  background: var(--navy);
+  padding: 45px 0;
+  border-bottom: 3px solid var(--gold);
+}
 
-    .trust-grid {
-      display: grid;
-      grid-template-columns: repeat(4,1fr);
-      text-align: center;
-      gap: 20px;
-    }
+.trust-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  text-align: center;
+  gap: 8px;
+}
 
-    .trust-item strong {
-      display: block;
-      color: var(--navy);
-      font-family: 'Manrope', sans-serif;
-      font-size: 23px;
-    }
+.trust-item strong {
+  display: block;
+  color: var(--gold);
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(38px, 6vw, 58px);
+  font-weight: 800;
+  line-height: 1.2;
+}
 
-    .trust-item span {
-      color: var(--muted);
-      font-size: 12px;
-    }
-
-    section { padding: 85px 0; }
+.trust-item span {
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}    section { padding: 85px 0; }
 
     .section-heading {
       text-align: center;
@@ -593,7 +596,7 @@
     <div class="container trust-grid">
       <div class="trust-item">
         <strong>20 Years</strong>
-        <span>Business Experience</span>
+        <span>Elevator Industry Experience</span>
       </div>
       <div class="trust-item">
         <strong>Complete</strong>
